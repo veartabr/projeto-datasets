@@ -1,0 +1,85 @@
+{"sale_id": "s_000", "timestamp": "2025-09-17T16:00:00-03:00", "user_id": "u_5", "revenue_brl": 250}
+{"sale_id": "s_001", "timestamp": "2025/09/11 08:00:00", "user_id": "u_8", "revenue_brl": 120}
+{"sale_id": "s_002", "timestamp": "2025-09-05T04:00:00-03:00", "user_id": "u_6", "revenue_brl": 90}
+{"sale_id": "s_003", "timestamp": "2025-09-20T14:00:00-03:00", "user_id": "u_8", "revenue_brl": 90}
+{"sale_id": "s_004", "timestamp": "2025/09/17 22:00:00", "user_id": "u_21", "revenue_brl": 200}
+{"sale_id": "s_005", "timestamp": "2025/09/06 19:00:00", "user_id": "u_19", "revenue_brl": 120}
+{"sale_id": "s_006", "timestamp": "2025/09/18 07:00:00", "user_id": "u_29", "revenue_brl": 120}
+{"sale_id": "s_007", "timestamp": "2025/09/12 05:00:00", "user_id": "u_10", "revenue_brl": null}
+{"sale_id": "s_008", "timestamp": "2025/09/25 15:00:00", "user_id": "u_6", "revenue_brl": 120}
+{"sale_id": "s_009", "timestamp": "2025-09-17T16:00:00-03:00", "user_id": "u_1", "revenue_brl": 90}
+{"sale_id": "s_010", "timestamp": "2025-09-03T15:00:00-03:00", "user_id": "u_22", "revenue_brl": 250}
+{"sale_id": "s_011", "timestamp": "2025/09/13 01:00:00", "user_id": "u_24", "revenue_brl": null}
+{"sale_id": "s_012", "timestamp": "2025/09/13 10:00:00", "user_id": "u_1", "revenue_brl": 120}
+{"sale_id": "s_013", "timestamp": "2025/09/04 02:00:00", "user_id": "u_26", "revenue_brl": 200}
+{"sale_id": "s_014", "timestamp": "2025-09-10T07:00:00-03:00", "user_id": "u_7", "revenue_brl": 90}
+{"sale_id": "s_015", "timestamp": "2025/09/07 09:00:00", "user_id": "u_16", "revenue_brl": 250}
+{"sale_id": "s_016", "timestamp": "2025/09/23 00:00:00", "user_id": "u_19", "revenue_brl": 120}
+{"sale_id": "s_017", "timestamp": "2025-09-07T12:00:00-03:00", "user_id": "u_24", "revenue_brl": 90}
+{"sale_id": "s_018", "timestamp": "2025/09/19 08:00:00", "user_id": "u_11", "revenue_brl": null}
+{"sale_id": "s_019", "timestamp": "2025/09/05 02:00:00", "user_id": "u_3", "revenue_brl": 90}
+{"sale_id": "s_020", "timestamp": "2025-09-17T23:00:00-03:00", "user_id": "u_13", "revenue_brl": 200}
+{"sale_id": "s_021", "timestamp": "2025-09-07T21:00:00-03:00", "user_id": "u_8", "revenue_brl": null}
+{"sale_id": "s_022", "timestamp": "2025/09/13 00:00:00", "user_id": "u_21", "revenue_brl": null}
+{"sale_id": "s_023", "timestamp": "2025/09/03 03:00:00", "user_id": "u_14", "revenue_brl": 90}
+{"sale_id": "s_024", "timestamp": "2025/09/08 04:00:00", "user_id": "u_27", "revenue_brl": 200}
+{"sale_id": "s_025", "timestamp": "2025/09/22 14:00:00", "user_id": "u_15", "revenue_brl": 200}
+{"sale_id": "s_026", "timestamp": "2025-09-09T10:00:00-03:00", "user_id": "u_4", "revenue_brl": 90}
+{"sale_id": "s_027", "timestamp": "2025-09-09T23:00:00-03:00", "user_id": "u_10", "revenue_brl": 200}
+{"sale_id": "s_028", "timestamp": "2025-09-22T14:00:00-03:00", "user_id": "u_22", "revenue_brl": null}
+{"sale_id": "s_029", "timestamp": "2025/09/13 11:00:00", "user_id": "u_23", "revenue_brl": 200}
+{"sale_id": "s_030", "timestamp": "2025-09-24T09:00:00-03:00", "user_id": "u_22", "revenue_brl": 250}
+{"sale_id": "s_031", "timestamp": "2025/09/02 09:00:00", "user_id": "u_22", "revenue_brl": 90}
+{"sale_id": "s_032", "timestamp": "2025-09-06T17:00:00-03:00", "user_id": "u_12", "revenue_brl": null}
+{"sale_id": "s_033", "timestamp": "2025/09/07 08:00:00", "user_id": "u_6", "revenue_brl": null}
+{"sale_id": "s_034", "timestamp": "2025-09-22T06:00:00-03:00", "user_id": "u_17", "revenue_brl": 200}
+{"sale_id": "s_035", "timestamp": "2025/09/23 17:00:00", "user_id": "u_21", "revenue_brl": null}
+{"sale_id": "s_036", "timestamp": "2025-09-26T08:00:00-03:00", "user_id": "u_16", "revenue_brl": 250}
+{"sale_id": "s_037", "timestamp": "2025-09-15T00:00:00-03:00", "user_id": "u_19", "revenue_brl": 200}
+{"sale_id": "s_038", "timestamp": "2025/09/03 10:00:00", "user_id": "u_18", "revenue_brl": 250}
+{"sale_id": "s_039", "timestamp": "2025-09-24T12:00:00-03:00", "user_id": "u_19", "revenue_brl": 200}
+{"sale_id": "s_040", "timestamp": "2025/09/12 14:00:00", "user_id": "u_5", "revenue_brl": null}
+{"sale_id": "s_041", "timestamp": "2025-09-16T06:00:00-03:00", "user_id": "u_19", "revenue_brl": 250}
+{"sale_id": "s_042", "timestamp": "2025/09/02 23:00:00", "user_id": "u_19", "revenue_brl": 200}
+{"sale_id": "s_043", "timestamp": "2025/09/12 12:00:00", "user_id": "u_10", "revenue_brl": 250}
+{"sale_id": "s_044", "timestamp": "2025-09-01T14:00:00-03:00", "user_id": "u_11", "revenue_brl": null}
+{"sale_id": "s_045", "timestamp": "2025-09-22T01:00:00-03:00", "user_id": "u_14", "revenue_brl": 120}
+{"sale_id": "s_046", "timestamp": "2025/09/08 08:00:00", "user_id": "u_12", "revenue_brl": 90}
+{"sale_id": "s_047", "timestamp": "2025/09/21 12:00:00", "user_id": "u_28", "revenue_brl": 250}
+{"sale_id": "s_048", "timestamp": "2025/09/10 10:00:00", "user_id": "u_4", "revenue_brl": 120}
+{"sale_id": "s_049", "timestamp": "2025-09-07T11:00:00-03:00", "user_id": "u_7", "revenue_brl": 250}
+{"sale_id": "s_050", "timestamp": "2025-09-05T17:00:00-03:00", "user_id": "u_5", "revenue_brl": 90}
+{"sale_id": "s_051", "timestamp": "2025-09-03T03:00:00-03:00", "user_id": "u_23", "revenue_brl": 90}
+{"sale_id": "s_052", "timestamp": "2025-09-16T14:00:00-03:00", "user_id": "u_27", "revenue_brl": null}
+{"sale_id": "s_053", "timestamp": "2025/09/17 12:00:00", "user_id": "u_17", "revenue_brl": 200}
+{"sale_id": "s_054", "timestamp": "2025-09-04T18:00:00-03:00", "user_id": "u_23", "revenue_brl": 200}
+{"sale_id": "s_055", "timestamp": "2025/09/05 15:00:00", "user_id": "u_9", "revenue_brl": 250}
+{"sale_id": "s_056", "timestamp": "2025/09/25 16:00:00", "user_id": "u_4", "revenue_brl": 250}
+{"sale_id": "s_057", "timestamp": "2025-09-19T11:00:00-03:00", "user_id": "u_20", "revenue_brl": 120}
+{"sale_id": "s_058", "timestamp": "2025-09-04T01:00:00-03:00", "user_id": "u_4", "revenue_brl": 120}
+{"sale_id": "s_059", "timestamp": "2025-09-14T07:00:00-03:00", "user_id": "u_23", "revenue_brl": 200}
+{"sale_id": "s_060", "timestamp": "2025/09/09 16:00:00", "user_id": "u_26", "revenue_brl": 200}
+{"sale_id": "s_061", "timestamp": "2025/09/17 01:00:00", "user_id": "u_23", "revenue_brl": 200}
+{"sale_id": "s_062", "timestamp": "2025/09/14 17:00:00", "user_id": "u_19", "revenue_brl": 250}
+{"sale_id": "s_063", "timestamp": "2025/09/16 20:00:00", "user_id": "u_30", "revenue_brl": 250}
+{"sale_id": "s_064", "timestamp": "2025/09/11 20:00:00", "user_id": "u_5", "revenue_brl": 90}
+{"sale_id": "s_065", "timestamp": "2025-09-01T12:00:00-03:00", "user_id": "u_19", "revenue_brl": 250}
+{"sale_id": "s_066", "timestamp": "2025-09-22T01:00:00-03:00", "user_id": "u_12", "revenue_brl": 250}
+{"sale_id": "s_067", "timestamp": "2025-09-20T12:00:00-03:00", "user_id": "u_25", "revenue_brl": 90}
+{"sale_id": "s_068", "timestamp": "2025-09-02T18:00:00-03:00", "user_id": "u_21", "revenue_brl": 200}
+{"sale_id": "s_069", "timestamp": "2025-09-15T08:00:00-03:00", "user_id": "u_2", "revenue_brl": 200}
+{"sale_id": "s_070", "timestamp": "2025/09/18 08:00:00", "user_id": "u_28", "revenue_brl": 200}
+{"sale_id": "s_071", "timestamp": "2025/09/10 17:00:00", "user_id": "u_15", "revenue_brl": 200}
+{"sale_id": "s_072", "timestamp": "2025/09/21 15:00:00", "user_id": "u_17", "revenue_brl": 200}
+{"sale_id": "s_073", "timestamp": "2025/09/03 02:00:00", "user_id": "u_16", "revenue_brl": 250}
+{"sale_id": "s_074", "timestamp": "2025/09/10 15:00:00", "user_id": "u_13", "revenue_brl": null}
+{"sale_id": "s_075", "timestamp": "2025/09/20 18:00:00", "user_id": "u_25", "revenue_brl": 120}
+{"sale_id": "s_076", "timestamp": "2025/09/22 11:00:00", "user_id": "u_2", "revenue_brl": null}
+{"sale_id": "s_077", "timestamp": "2025-09-14T09:00:00-03:00", "user_id": "u_2", "revenue_brl": 90}
+{"sale_id": "s_078", "timestamp": "2025-09-02T20:00:00-03:00", "user_id": "u_8", "revenue_brl": null}
+{"sale_id": "s_079", "timestamp": "2025-09-18T22:00:00-03:00", "user_id": "u_13", "revenue_brl": null}
+{"sale_id": "s_028", "timestamp": "2025-09-22T14:00:00-03:00", "user_id": "u_22", "revenue_brl": null}
+{"sale_id": "s_004", "timestamp": "2025/09/17 22:00:00", "user_id": "u_21", "revenue_brl": 200}
+{"sale_id": "s_010", "timestamp": "2025-09-03T15:00:00-03:00", "user_id": "u_22", "revenue_brl": 250}
+{"sale_id": "s_061", "timestamp": "2025/09/17 01:00:00", "user_id": "u_23", "revenue_brl": 200}
+{"sale_id": "s_039", "timestamp": "2025-09-24T12:00:00-03:00", "user_id": "u_19", "revenue_brl": 200}
